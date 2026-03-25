@@ -1,0 +1,11 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+*.suo
+*.user
+*.cache
+packages/
+*.log
+*.exe
+*.dll
+*.pdb
